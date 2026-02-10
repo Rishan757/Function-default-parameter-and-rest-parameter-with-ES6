@@ -1,0 +1,1 @@
+# Function-default-parameter-and-rest-parameter-with-ES6
